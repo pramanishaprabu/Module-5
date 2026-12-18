@@ -31,6 +31,26 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+
+class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+class Employee(Details):
+    def show(self):
+        print("Employee:", self.name, self.age)
+
+class Patient(Details):
+    def show(self):
+        print("Patient:", self.name, self.age)
+
+e = Employee("Arun", 30)
+e.show()
+
+p = Patient("Kumar", 45)
+p.show()
 ## Sample Output
 
+Employee: Arun 30
+Patient: Kumar 45
